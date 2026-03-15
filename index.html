@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Aplikasi Manajemen Nilai Siswa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Aplikasi Manajemen Nilai Siswa</h1>
+
+    <div class="statistik">
+      <h2>Statistik Kelas</h2>
+      <div class="statistik-detail">
+        <div class="statistik-card">
+          <p><b>Total Siswa</b></p>
+          <p class="statistik-val" id="total"></p>
+        </div>
+        <div class="statistik-card">
+          <p><b>Rata-rata kelas</b></p>
+          <p class="statistik-val" id="avg"></p>
+        </div>
+        <div class="statistik-card">
+          <p><b>Nilai tertinggi</b></p>
+          <p class="statistik-val" id="max"></p>
+        </div>
+        <div class="statistik-card">
+          <p><b>Nilai terendah</b></p>
+          <p class="statistik-val" id="min"></p>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <h2>Tambah / Edit Siswa</h2>
+
+    <form id="formSiswa">
+      <input id="nama" placeholder="Nama Siswa" required />
+
+      <input id="matematika" type="number" placeholder="Matematika" required />
+
+      <input id="ipa" type="number" placeholder="IPA" required />
+
+      <input id="bInggris" type="number" placeholder="B. Inggris" required />
+
+      <button type="submit">Simpan</button>
+    </form>
+
+    <hr />
+
+    <h2>Daftar Nilai Siswa</h2>
+
+    <input id="search" placeholder="Cari nama siswa" />
+
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama</th>
+          <th>Matematika</th>
+          <th>IPA</th>
+          <th>B. Inggris</th>
+          <th>Rata-rata</th>
+          <th>Peringkat</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+
+      <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>
